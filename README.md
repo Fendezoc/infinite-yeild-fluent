@@ -242,7 +242,7 @@ Dự án sử dụng command system gốc của Infinite Yield và thư viện F
 ### Thông tin tác giả
 
 - **Tên dự án:** Infinite Yield — Fluent UI Edition
-- **GitHub:** [Fndezoc]
+- **GitHub:** [Fendezoc]
 - **Năm:** 2026
 
 ---
