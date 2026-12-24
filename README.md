@@ -205,3 +205,50 @@ Mở tab **Settings** để điều chỉnh các tùy chọn có sẵn.
 **∞ Infinite Yield — Fluent UI Edition**
 
 *One interface. A more organized command experience.*
+## © Copyright & Author
+
+**Copyright © 2026 [Fendezoc]**
+
+All rights reserved for the original modifications, Fluent UI integration, custom interface design, and additional features created for this project.
+
+This project is based on the original Infinite Yield command system and uses the Fluent UI library.
+
+- Original Infinite Yield code remains credited to its respective authors.
+- Fluent UI remains the property of its respective developers.
+- Third-party components retain their original licenses and copyright notices.
+- Unauthorized redistribution of modified versions without proper attribution is discouraged.
+
+### Author
+
+- **Project:** Infinite Yield — Fluent UI Edition
+- **Author:** [Fendezoc]
+- **GitHub:** [Fendezoc]
+- **Year:** 2026
+
+---
+
+## © Bản quyền & Tác giả
+
+**Bản quyền © 2026 [Fendezoc]**
+
+Bảo lưu quyền đối với các phần chỉnh sửa, tích hợp Fluent UI, thiết kế giao diện tùy chỉnh và những tính năng bổ sung do tác giả phát triển trong dự án này.
+
+Dự án sử dụng command system gốc của Infinite Yield và thư viện Fluent UI.
+
+- Mã nguồn Infinite Yield gốc vẫn thuộc quyền tác giả tương ứng.
+- Fluent UI vẫn thuộc quyền của nhà phát triển thư viện.
+- Các thành phần bên thứ ba tiếp tục tuân theo giấy phép và thông báo bản quyền ban đầu.
+- Không tự ý phân phối lại phiên bản chỉnh sửa mà không ghi nhận tác giả.
+
+### Thông tin tác giả
+
+- **Tên dự án:** Infinite Yield — Fluent UI Edition
+- **Tác giả:** [Fendezoc]
+- **GitHub:** [Fndezoc]
+- **Năm:** 2026
+
+---
+
+*Designed and customized with care.*
+
+*Created by [Fendezoc].*
