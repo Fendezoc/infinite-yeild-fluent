@@ -1,127 +1,198 @@
 # ∞ Infinite Yield — Fluent UI Edition
 
-**A Fluent UI interface for Infinite Yield**
+**A modern Fluent UI interface for Infinite Yield.**
 
-Infinite Yield Fluent Edition là phiên bản giao diện được tích hợp Fluent UI, mang đến trải nghiệm sử dụng gọn gàng, hiện đại và dễ thao tác hơn, đồng thời giữ lại command engine của Infinite Yield.
+Infinite Yield Fluent Edition is a customized version of Infinite Yield featuring a modern Fluent UI interface, improved command navigation, real-time search, and a more organized user experience while retaining the original command engine.
+
+---
 
 ## ✨ Features
 
-- **Fluent UI:** Giao diện hiện đại, Dark Theme.
-- **Command Search:** Tìm kiếm lệnh theo tên và alias.
-- **Command Description:** Xem tác dụng và cú pháp lệnh.
-- **Command Executor:** Thực thi lệnh trực tiếp.
-- **Aliases:** Quản lý tên gọi thay thế.
-- **Keybinds:** Quản lý phím tắt.
-- **Waypoints:** Lưu và quản lý vị trí.
-- **Plugins:** Quản lý plugin.
-- **Settings:** Tùy chỉnh thiết lập.
-- **About:** Thông tin phiên bản và dự án.
+- **Fluent UI:** Modern interface with Dark Theme.
+- **Command Search:** Search commands by name or alias.
+- **Command Description:** View command descriptions, effects, and syntax.
+- **Command Executor:** Execute commands directly through the interface.
+- **Aliases:** Manage command aliases.
+- **Keybinds:** Configure keyboard shortcuts.
+- **Waypoints:** Save and manage locations.
+- **Plugins:** Manage plugins where supported.
+- **Settings:** Customize available options.
+- **About:** View project information and branding.
 
+---
 
-Dự án được đóng gói trong một file Lua duy nhất.
+## 📂 Project Structure
+
+```text
+infinite-yeild-fluent/
+├── iy_fluent.lua
+└── README.md
+```
+
+The project is packaged into a single Lua file for easier management and editing.
+
+---
 
 ## ⚙️ Installation
 
-1. Tải file `iy_fluent.lua`.
-2. Mở môi trường Roblox được hỗ trợ.
-3. Chạy file Lua.
-4. Chờ Fluent UI khởi tạo.
+1. Download `iy_fluent.lua`.
+2. Open a compatible Roblox testing environment.
+3. Run the Lua file.
+4. Wait for Fluent UI to initialize.
 
-## 🚀 Quick Start — Hướng dẫn sử dụng nhanh
+> Some features may depend on executor APIs and the Fluent UI version.
+
+---
+
+## 🚀 Quick Start — English
+
+### 1. Open the Interface
+
+After successfully running the script, the Infinite Yield Fluent UI window should appear.
+
+- Use `RightControl` to toggle the interface if supported by the Fluent configuration.
+- Select a tab from the navigation menu to access its features.
+
+### 2. Run a Command
+
+1. Open the **Commands** tab.
+2. Enter a command name in the **Search** box.
+3. Select the command you want to use.
+4. Read its description and syntax.
+5. Enter the required arguments.
+6. Click **Run Selected Command**.
+
+### 3. Use the Executor
+
+1. Open the **Executor** tab.
+2. Enter a command in the input field.
+3. Check the command syntax.
+4. Click the execute button.
+
+### 4. Manage Aliases
+
+- Open the **Aliases** tab.
+- Create an alias for a command.
+- View existing aliases.
+- Remove aliases you no longer need.
+
+### 5. Manage Keybinds
+
+- Open the **Keybinds** tab.
+- Select a key.
+- Assign a command to that key.
+- Check the assigned shortcut before using it.
+
+### 6. Use Waypoints
+
+- **Save:** Save your current location.
+- **Teleport:** Move to a saved location.
+- **Delete:** Remove an unwanted waypoint.
+
+### 7. Manage Plugins
+
+- Open the **Plugins** tab.
+- View available plugins.
+- Load or remove plugins if supported by your environment.
+- Only use plugins from trusted sources.
+
+### 8. Configure Settings
+
+Open the **Settings** tab to customize the options available in your version.
+
+---
+
+## 🚀 Hướng dẫn sử dụng nhanh — Tiếng Việt
 
 ### 1. Mở giao diện
 
 Sau khi chạy script thành công, cửa sổ Infinite Yield Fluent UI sẽ xuất hiện.
 
-- Sử dụng phím `RightControl` để ẩn hoặc hiện giao diện nếu cấu hình Fluent hỗ trợ.
-- Chọn tab ở thanh điều hướng để mở từng nhóm chức năng.
+- Dùng `RightControl` để ẩn hoặc hiện giao diện nếu cấu hình hỗ trợ.
+- Chọn tab trên thanh điều hướng để sử dụng chức năng.
 
-### 2. Chạy một lệnh
+### 2. Chạy lệnh
 
 1. Mở tab **Commands**.
 2. Nhập tên lệnh vào ô **Search**.
 3. Chọn lệnh muốn sử dụng.
-4. Đọc phần mô tả để hiểu tác dụng và cú pháp.
-5. Nhập tham số nếu lệnh yêu cầu.
+4. Đọc mô tả và cú pháp.
+5. Nhập tham số nếu cần.
 6. Nhấn **Run Selected Command**.
 
 ### 3. Sử dụng Executor
 
 1. Mở tab **Executor**.
-2. Nhập câu lệnh vào ô nhập liệu.
+2. Nhập câu lệnh.
 3. Kiểm tra cú pháp.
 4. Nhấn nút thực thi.
 
 ### 4. Quản lý Aliases
 
-- Mở tab **Aliases**.
-- Tạo alias để gọi lệnh bằng tên ngắn hơn.
-- Xem danh sách alias hiện có.
-- Xóa alias không còn sử dụng.
+- Tạo alias cho lệnh.
+- Xem danh sách alias.
+- Xóa alias không cần thiết.
 
 ### 5. Quản lý Keybinds
 
-- Mở tab **Keybinds**.
 - Chọn phím muốn gán.
-- Chọn lệnh tương ứng.
-- Kiểm tra lại phím tắt trước khi sử dụng.
+- Gán lệnh tương ứng.
+- Kiểm tra lại phím tắt.
 
 ### 6. Sử dụng Waypoints
 
 - **Save:** Lưu vị trí hiện tại.
 - **Teleport:** Di chuyển đến vị trí đã lưu.
-- **Delete:** Xóa waypoint không cần thiết.
+- **Delete:** Xóa vị trí đã lưu.
 
 ### 7. Quản lý Plugins
 
-- Mở tab **Plugins**.
-- Xem các plugin hiện có.
-- Nạp hoặc gỡ plugin nếu môi trường hỗ trợ.
+- Xem danh sách plugin.
+- Nạp hoặc gỡ plugin nếu được hỗ trợ.
 - Chỉ sử dụng plugin từ nguồn đáng tin cậy.
 
-### 8. Tùy chỉnh Settings
+### 8. Settings
 
-Mở tab **Settings** để điều chỉnh các tùy chọn được cung cấp trong phiên bản hiện tại.
+Mở tab **Settings** để điều chỉnh các tùy chọn có sẵn.
+
+---
 
 ## 🧭 Interface Overview
 
-| Tab | Chức năng |
+| Tab | Description |
 |---|---|
-| Commands | Tìm kiếm, xem mô tả và chạy lệnh |
-| Executor | Nhập và thực thi lệnh |
-| Settings | Tùy chỉnh thiết lập |
-| Aliases | Quản lý alias |
-| Keybinds | Quản lý phím tắt |
-| Waypoints | Quản lý vị trí |
-| Plugins | Quản lý plugin |
-| About | Thông tin dự án |
+| Commands | Search, inspect, and run commands |
+| Executor | Execute commands manually |
+| Settings | Customize available settings |
+| Aliases | Manage command aliases |
+| Keybinds | Manage keyboard shortcuts |
+| Waypoints | Manage saved locations |
+| Plugins | Manage plugins |
+| About | Project information |
 
-## 🔎 Command Search
-
-Search hỗ trợ:
-
-- Tìm kiếm theo tên lệnh.
-- Tìm kiếm theo alias.
-- Lọc danh sách lệnh.
-- Xem mô tả và cú pháp trước khi thực thi.
+---
 
 ## ❓ Troubleshooting
 
-| Vấn đề | Cách kiểm tra |
+| Issue | Possible Solution |
 |---|---|
-| Fluent UI không xuất hiện | Kiểm tra kết nối và khả năng tải thư viện Fluent |
-| Không tìm thấy lệnh | Thử tìm bằng tên hoặc alias |
-| Lệnh không chạy | Kiểm tra cú pháp và tham số |
-| Keybind không hoạt động | Kiểm tra API bàn phím của môi trường |
-| Plugin không tải | Kiểm tra nguồn plugin và API hỗ trợ |
+| Fluent UI does not appear | Check your connection and Fluent library availability |
+| Command not found | Search using its name or alias |
+| Command does not execute | Check syntax and required arguments |
+| Keybind does not work | Check keyboard API support |
+| Plugin fails to load | Check the plugin source and API compatibility |
+
+---
 
 ## ⚠️ Disclaimer
 
-- Đây là bản giao diện tùy chỉnh dựa trên Infinite Yield.
-- Không phải sản phẩm chính thức của Fluent UI hoặc Roblox.
-- Chỉ sử dụng trong môi trường mà bạn được phép kiểm thử.
-- Không chạy plugin từ nguồn không đáng tin cậy.
-- Chưa xác minh khả năng tương thích trên mọi executor.
+- This is a community-customized interface based on Infinite Yield.
+- It is not an official product of Fluent UI or Roblox.
+- Use only in environments where you have permission to test.
+- Do not execute plugins from untrusted sources.
+- Compatibility with every executor has not been verified.
+
+---
 
 ## 📜 Credits
 
