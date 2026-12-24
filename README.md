@@ -221,7 +221,6 @@ This project is based on the original Infinite Yield command system and uses the
 ### Author
 
 - **Project:** Infinite Yield — Fluent UI Edition
-- **Author:** [Fendezoc]
 - **GitHub:** [Fendezoc]
 - **Year:** 2026
 
@@ -243,7 +242,6 @@ Dự án sử dụng command system gốc của Infinite Yield và thư viện F
 ### Thông tin tác giả
 
 - **Tên dự án:** Infinite Yield — Fluent UI Edition
-- **Tác giả:** [Fendezoc]
 - **GitHub:** [Fndezoc]
 - **Năm:** 2026
 
