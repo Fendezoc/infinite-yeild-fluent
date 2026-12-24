@@ -250,4 +250,7 @@ Dự án sử dụng command system gốc của Infinite Yield và thư viện F
 *Designed and customized with care.*
 
 *Created by [Fendezoc].*
+
+**Note: It’s all just vibe code**
+
 **Lưu ý: Tất cả đống này đều là vibe code**
